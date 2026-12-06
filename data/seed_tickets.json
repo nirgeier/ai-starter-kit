@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tkt_seed01",
+    "customer_id": "cust_100",
+    "title": "לא מצליח להתחבר לחשבון",
+    "description": "המשתמש מקבל שגיאה לאחר הזנת הסיסמה. ניסה לאפס סיסמה פעמיים.",
+    "status": "open",
+    "created_at": "2026-11-01T09:15:00Z"
+  },
+  {
+    "id": "tkt_seed02",
+    "customer_id": "cust_101",
+    "title": "חיוב כפול בחשבונית נובמבר",
+    "description": "מופיעים שני חיובים על אותו מנוי בחודש נובמבר.",
+    "status": "in_progress",
+    "created_at": "2026-11-03T14:40:00Z"
+  },
+  {
+    "id": "tkt_seed03",
+    "customer_id": "cust_100",
+    "title": "בקשה להוספת משתמש נוסף",
+    "description": "צריך להוסיף משתמש לצוות התמיכה עם הרשאת קריאה בלבד.",
+    "status": "closed",
+    "created_at": "2026-11-05T08:05:00Z"
+  },
+  {
+    "id": "tkt_seed04",
+    "customer_id": "cust_102",
+    "title": "היישום קורס בעת העלאת קובץ",
+    "description": "קובץ CSV בגודל 8MB מפיל את המסך. קורה גם בדפדפן אחר.",
+    "status": "open",
+    "created_at": "2026-11-06T11:20:00Z"
+  }
+]
